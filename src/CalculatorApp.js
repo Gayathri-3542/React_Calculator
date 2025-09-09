@@ -41,7 +41,8 @@ const CalculatorApp = () => {
       <h1>React Calculator</h1>
 
       {/* input box shows the typed expression */}
-      <input value={expression} readOnly />
+  <input type="text" value={expression} readOnly />
+
 
       {/* result shows below input */}
       <div className="result">{result}</div>
